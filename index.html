@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кинотеатр Космик в Сергиевом Посаде: афиша, сеансы, премьеры и акции.">
+  <title>Космик - кинотеатр</title>
+  <!-- <link rel="stylesheet" href="assets/css/style.css"> -->
+  <link rel="stylesheet" href="sass/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__inner container">
+      <div class="header__side header__side--left">
+        <a class="header__city" href="cinemas.html" aria-label="Выбрать кинотеатр"><span
+            class="header__pin"></span>Сергиев Посад</a>
+        <a class="header__link" href="sessions.html">Сеансы</a>
+      </div>
+      <a class="logo" href="index.html" aria-label="Космик, главная"><img class="logo__image"
+          src="images/logo.svg" alt="Космик кинотеатр"></a>
+      <nav class="header__side header__side--right" aria-label="Основная навигация">
+        <a class="header__link" href="#promotions">Акции</a>
+        <a class="header__link" href="cinemas.html">Кинотеатры</a>
+        <a class="header__link header__link--icon" href="#poster" aria-label="Поиск фильмов">⌕</a>
+      </nav>
+      <button class="header__burger" type="button" aria-label="Открыть меню"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" aria-hidden="true">
+      <a href="#poster">Афиша</a><a href="#coming">Скоро в кино</a><a href="#promotions">Акции</a>
+      <a href="#contacts">Контакты</a><a href="sessions.html">Сеансы</a><a href="cinemas.html">Кинотеатры</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content container">
+        <p class="hero__eyebrow">Большое кино начинается здесь</p>
+        <h1 class="hero__title">Погрузись в мир кино</h1>
+        <p class="hero__text">Новинки, премьеры и лучшие места в зале</p>
+        <div class="hero__actions">
+          <a class="button" href="sessions.html">Купить билет</a>
+          <a class="button button--secondary" href="#poster">Афиша</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog catalog--glow" id="poster">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-heading__caption">Сейчас на экранах</p>
+          <h2 class="section-heading__title">Афиша</h2>
+        </div>
+        <div class="catalog__grid">
+          <article class="movie-card"><a class="movie-card__poster" href="movie.html"><img
+                src="images/john-wick.jpg" alt="Постер фильма Джон Уик"></a>
+            <div class="movie-card__body">
+              <h3>Джон Уик 4</h3>
+              <p>Боевик / Триллер</p><span>7.0 · 18+</span><a class="button button--small" href="sessions.html">Купить
+                билет</a>
+            </div>
+          </article>
+          <article class="movie-card"><a class="movie-card__poster" href="movie.html"><img
+                src="images/mission-impossible.jpg" alt="Постер фильма Миссия невыполнима"></a>
+            <div class="movie-card__body">
+              <h3>Миссия невыполнима</h3>
+              <p>Боевик / Приключения</p><span>7.8 · 16+</span><a class="button button--small"
+                href="sessions.html">Купить билет</a>
+            </div>
+          </article>
+          <article class="movie-card"><a class="movie-card__poster" href="movie.html"><img
+                src="images/avatar.jpg" alt="Постер фильма Аватар"></a>
+            <div class="movie-card__body">
+              <h3>Аватар: Путь воды</h3>
+              <p>Фантастика / Драма</p><span>8.1 · 12+</span><a class="button button--small" href="sessions.html">Купить
+                билет</a>
+            </div>
+          </article>
+          <article class="movie-card is-extra"><a class="movie-card__poster" href="movie.html"><img
+                src="images/oppenheimer.jpg" alt="Постер фильма Оппенгеймер"></a>
+            <div class="movie-card__body">
+              <h3>Оппенгеймер</h3>
+              <p>Драма / Биография</p><span>8.4 · 18+</span><a class="button button--small" href="sessions.html">Купить
+                билет</a>
+            </div>
+          </article>
+          <article class="movie-card is-extra"><a class="movie-card__poster" href="movie.html"><img
+                src="images/barbie.jpg" alt="Постер фильма Барби"></a>
+            <div class="movie-card__body">
+              <h3>Барби</h3>
+              <p>Комедия / Фэнтези</p><span>7.2 · 12+</span><a class="button button--small" href="sessions.html">Купить
+                билет</a>
+            </div>
+          </article>
+          <article class="movie-card is-extra"><a class="movie-card__poster" href="movie.html"><img
+                src="images/spirited-away.jpg" alt="Постер фильма Унесённые призраками"></a>
+            <div class="movie-card__body">
+              <h3>Унесённые призраками</h3>
+              <p>Аниме / Приключения</p><span>8.6 · 6+</span><a class="button button--small" href="sessions.html">Купить
+                билет</a>
+            </div>
+          </article>
+        </div>
+        <button class="show-more" type="button" data-show-more>Показать все <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="catalog" id="coming">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-heading__caption">Готовимся к премьерам</p>
+          <h2 class="section-heading__title">Скоро в кино</h2>
+        </div>
+        <div class="catalog__grid">
+          <article class="movie-card">
+            <div class="movie-card__poster"><img src="images/oppenheimer.jpg"
+                alt="Постер фильма Оппенгеймер"><span class="movie-card__date">27 июня</span></div>
+            <div class="movie-card__body">
+              <h3>Оппенгеймер</h3>
+              <p>Драма / Биография</p><span>8.4 · 18+</span><a class="button button--small button--secondary"
+                href="movie.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__poster"><img src="images/barbie.jpg" alt="Постер фильма Барби"><span
+                class="movie-card__date">4 июля</span></div>
+            <div class="movie-card__body">
+              <h3>Барби</h3>
+              <p>Комедия / Фэнтези</p><span>7.2 · 12+</span><a class="button button--small button--secondary"
+                href="movie.html">Подробнее</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__poster"><img src="images/spirited-away.jpg"
+                alt="Постер фильма Унесённые призраками"><span class="movie-card__date">11 июля</span></div>
+            <div class="movie-card__body">
+              <h3>Унесённые призраками</h3>
+              <p>Аниме / Приключения</p><span>8.6 · 6+</span><a class="button button--small button--secondary"
+                href="movie.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promotions" id="promotions">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-heading__caption">Выгодные предложения</p>
+          <h2 class="section-heading__title">Акции и спецпредложения</h2>
+        </div>
+        <div class="promotions__grid">
+          <article class="promo-card promo-card--student">
+            <div class="promo-card__content"><span>По средам</span>
+              <h3>Студенческая среда</h3>
+              <p>Скидка 30% на билеты при предъявлении студенческого.</p><button
+                class="button button--small button--secondary" data-modal-open="student">Подробнее</button>
+            </div>
+            <div class="promo-card__art">30%</div>
+          </article>
+          <article class="promo-card promo-card--family">
+            <div class="promo-card__content"><span>Для всей семьи</span>
+              <h3>Семейный билет</h3>
+              <p>Специальная цена на совместный поход в кино.</p><button class="button button--small button--secondary"
+                data-modal-open="family">Подробнее</button>
+            </div>
+            <div class="promo-card__art">4×</div>
+          </article>
+          <article class="promo-card promo-card--birthday">
+            <div class="promo-card__content"><span>В день рождения</span>
+              <h3>Праздник в Космик</h3>
+              <p>Имениннику скидка 20% и подарок от кинотеатра.</p><button
+                class="button button--small button--secondary" data-modal-open="birthday">Подробнее</button>
+            </div>
+            <div class="promo-card__art">−20%</div>
+          </article>
+          <article class="promo-card promo-card--student is-extra">
+            <div class="promo-card__content"><span>Каждый понедельник</span>
+              <h3>День зрителя</h3>
+              <p>Единая цена на утренние и дневные сеансы.</p><button class="button button--small button--secondary"
+                data-modal-open="viewer">Подробнее</button>
+            </div>
+            <div class="promo-card__art">250₽</div>
+          </article>
+          <article class="promo-card promo-card--family is-extra">
+            <div class="promo-card__content"><span>Для двоих</span>
+              <h3>Киносвидание</h3>
+              <p>Два билета и большой попкорн по одной цене.</p><button class="button button--small button--secondary"
+                data-modal-open="date">Подробнее</button>
+            </div>
+            <div class="promo-card__art">2+1</div>
+          </article>
+          <article class="promo-card promo-card--birthday is-extra">
+            <div class="promo-card__content"><span>После 21:00</span>
+              <h3>Ночной сеанс</h3>
+              <p>Скидка 15% на последний сеанс дня.</p><button class="button button--small button--secondary"
+                data-modal-open="night">Подробнее</button>
+            </div>
+            <div class="promo-card__art">−15%</div>
+          </article>
+        </div>
+        <button class="show-more show-more--light" type="button" data-show-more>Все акции <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-heading__caption">Мы рядом</p>
+          <h2 class="section-heading__title">Контакты</h2>
+        </div>
+        <p class="contacts__lead">Не пришёл билет, возникли проблемы с оплатой или остались вопросы по сеансам?
+          Позвоните нам.</p>
+        <div class="contacts__grid">
+          <article class="contact-card"><span class="contact-card__label">Кинотеатр</span>
+            <h3>Космик Капитолий</h3><a href="tel:+71234567890">+7 (123) 456-78-90</a>
+            <p>Ново­угличское шоссе, д. 85, ТРЦ «Капитолий»</p>
+          </article>
+          <article class="contact-card"><span class="contact-card__label">Кинотеатр</span>
+            <h3>Космик 7я</h3><a href="tel:+71234567890">+7 (123) 456-78-90</a>
+            <p>ул. Вознесенская, 32а, ТРЦ «Счастливая 7я»</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <button class="button footer__support" type="button" data-lost-ticket>Мне не пришёл билет</button>
+      <div class="footer__brand"><a class="logo" href="index.html"><img class="logo__image" src="images/logo.svg"
+            alt="Космик кинотеатр"></a><a class="footer__social" href="#">VK ВКонтакте</a></div>
+      <div class="footer__menu"><strong>Меню</strong><a href="#poster">Афиша</a><a href="#promotions">Акции</a><a
+          href="#contacts">Контакты</a><a href="sessions.html">Сеансы</a><a href="#coming">Скоро в кино</a></div>
+      <div class="footer__address"><strong>Сергиев Посад</strong><b>Космик Капитолий</b>
+        <p>Ново­угличское шоссе, д.85, ТРЦ «Капитолий»</p><b>Космик 7я</b>
+        <p>ул. Вознесенская, 32а, ТРЦ «Счастливая 7я»</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="info-modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button
+        class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button><span
+        class="modal__tag">Акция</span>
+      <h2 id="modal-title">Специальное предложение</h2>
+      <p id="modal-text">Подробная информация об акции.</p><a class="button" href="sessions.html">Выбрать сеанс</a>
+    </div>
+  </div>
+  <div class="modal" id="ticket-modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="ticket-title"><button
+        class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button><span
+        class="modal__tag">Поддержка</span>
+      <h2 id="ticket-title">Мне не пришёл билет</h2>
+      <p>Оставьте данные покупки. Мы проверим заказ и свяжемся с вами.</p>
+      <form class="form"><label>Номер телефона<input type="tel" name="phone" placeholder="+7 (___) ___-__-__"
+            required></label><label>Название фильма<input type="text" name="movie" placeholder="Например, Джон Уик 4"
+            required></label><label>Дата сеанса<input type="date" name="date" required></label><button class="button"
+          type="submit">Отправить</button>
+        <p class="form__success" role="status">Заявка отправлена. Мы скоро свяжемся с вами.</p>
+      </form>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

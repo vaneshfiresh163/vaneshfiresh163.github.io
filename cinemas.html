@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кинотеатры сети Космик в Сергиевом Посаде.">
+  <title>Кинотеатры - Космик</title>
+  <link rel="stylesheet" href="sass/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__inner container">
+      <div class="header__side header__side--left"><a class="header__city" href="cinemas.html"><span
+            class="header__pin"></span>Сергиев Посад</a><a class="header__link" href="sessions.html">Сеансы</a></div><a
+        class="logo" href="index.html"><img class="logo__image" src="images/logo.svg" alt="Космик кинотеатр"></a>
+      <nav class="header__side header__side--right"><a class="header__link" href="index.html#promotions">Акции</a><a
+          class="header__link header__link--active" href="cinemas.html">Кинотеатры</a><a
+          class="header__link header__link--icon" href="#cinemas">⌕</a></nav><button class="header__burger"
+        type="button" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" aria-hidden="true"><a href="index.html#poster">Афиша</a><a href="index.html#coming">Скоро в
+        кино</a><a href="index.html#promotions">Акции</a><a href="index.html#contacts">Контакты</a><a
+        href="sessions.html">Сеансы</a><a href="cinemas.html">Кинотеатры</a></div>
+  </header>
+  <main>
+    <section class="page-hero page-hero--cinemas">
+      <div class="page-hero__content container">
+        <p>Сеть кинотеатров</p>
+        <h1>Кинотеатры</h1><span>Найдите ближайший «Космик» и узнайте всё о его расположении и возможностях</span>
+      </div>
+    </section>
+    <section class="cinemas" id="cinemas">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-heading__caption">Сергиев Посад</p>
+          <h2 class="section-heading__title">Космик рядом</h2>
+        </div>
+        <div class="cinemas__grid">
+          <article class="cinema-card">
+            <div class="cinema-card__top"><span>01</span>
+              <h3>Космик Капитолий</h3>
+            </div>
+            <dl>
+              <div>
+                <dt>Телефон</dt>
+                <dd><a href="tel:+71234567890">+7 (123) 456-78-90</a></dd>
+              </div>
+              <div>
+                <dt>Адрес</dt>
+                <dd>Ново­угличское шоссе, д.85,<br>ТРЦ «Капитолий»</dd>
+              </div>
+              <div>
+                <dt>Режим работы</dt>
+                <dd>Пн–Чт: 10:00–22:00<br>Пт–Вс: 10:00–00:00</dd>
+              </div>
+            </dl><a class="button button--secondary" href="sessions.html">Посмотреть сеансы</a>
+          </article>
+          <article class="cinema-card">
+            <div class="cinema-card__top"><span>02</span>
+              <h3>Космик 7я</h3>
+            </div>
+            <dl>
+              <div>
+                <dt>Телефон</dt>
+                <dd><a href="tel:+71234567890">+7 (123) 456-78-90</a></dd>
+              </div>
+              <div>
+                <dt>Адрес</dt>
+                <dd>ул. Вознесенская, 32а,<br>ТРЦ «Счастливая 7я»</dd>
+              </div>
+              <div>
+                <dt>Режим работы</dt>
+                <dd>Пн–Чт: 10:00–22:00<br>Пт–Вс: 10:00–00:00</dd>
+              </div>
+            </dl><a class="button button--secondary" href="sessions.html">Посмотреть сеансы</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner container"><button class="button footer__support" data-lost-ticket>Мне не пришёл
+        билет</button>
+      <div class="footer__brand"><a class="logo" href="index.html"><img class="logo__image" src="images/logo.svg"
+            alt="Космик кинотеатр"></a><a class="footer__social" href="#">VK ВКонтакте</a></div>
+      <div class="footer__menu"><strong>Меню</strong><a href="index.html#poster">Афиша</a><a
+          href="index.html#promotions">Акции</a><a href="index.html#contacts">Контакты</a><a
+          href="sessions.html">Сеансы</a><a href="index.html#coming">Скоро в кино</a></div>
+      <div class="footer__address"><strong>Сергиев Посад</strong><b>Космик Капитолий</b>
+        <p>Ново­угличское шоссе, д.85, ТРЦ «Капитолий»</p><b>Космик 7я</b>
+        <p>ул. Вознесенская, 32а, ТРЦ «Счастливая 7я»</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="ticket-modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog"><button class="modal__close" data-modal-close>×</button><span
+        class="modal__tag">Поддержка</span>
+      <h2>Мне не пришёл билет</h2>
+      <p>Оставьте данные покупки, и мы свяжемся с вами.</p>
+      <form class="form"><label>Номер телефона<input type="tel" required></label><label>Название фильма<input
+            type="text" required></label><label>Дата сеанса<input type="date" required></label><button
+          class="button">Отправить</button>
+        <p class="form__success">Заявка отправлена.</p>
+      </form>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

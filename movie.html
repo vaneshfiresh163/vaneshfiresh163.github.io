@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Информация о фильме Джон Уик 4 и доступные сеансы.">
+  <title>Джон Уик 4 - Космик</title>
+  <link rel="stylesheet" href="sass/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__inner container">
+      <div class="header__side header__side--left"><a class="header__city" href="cinemas.html"><span
+            class="header__pin"></span>Сергиев Посад</a><a class="header__link" href="sessions.html">Сеансы</a></div><a
+        class="logo" href="index.html"><img class="logo__image" src="images/logo.svg" alt="Космик кинотеатр"></a>
+      <nav class="header__side header__side--right"><a class="header__link" href="index.html#promotions">Акции</a><a
+          class="header__link" href="cinemas.html">Кинотеатры</a><a class="header__link header__link--icon"
+          href="index.html#poster">⌕</a></nav><button class="header__burger" type="button"
+        aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" aria-hidden="true"><a href="index.html#poster">Афиша</a><a href="index.html#coming">Скоро в
+        кино</a><a href="index.html#promotions">Акции</a><a href="index.html#contacts">Контакты</a><a
+        href="sessions.html">Сеансы</a><a href="cinemas.html">Кинотеатры</a></div>
+  </header>
+  <main>
+    <section class="movie-hero">
+      <div class="movie-hero__backdrop"></div>
+      <div class="movie-hero__inner container"><img class="movie-hero__poster" src="images/john-wick.jpg"
+          alt="Джон Уик 4">
+        <div class="movie-hero__content">
+          <p class="movie-hero__overline">Сейчас в кино</p>
+          <h1>Джон Уик 4</h1>
+          <div class="movie-hero__tags"><span>18+</span><span>Боевик</span><span>2 ч 49 мин</span></div>
+          <p class="movie-hero__description">Джон Уик находит способ одержать победу над Правлением кланов. Но прежде
+            ему предстоит сразиться с новым врагом и пройти путь от Нью-Йорка до Парижа.</p>
+          <div class="movie-hero__actions"><a class="button" href="#movie-sessions">Купить билет</a><button
+              class="button button--secondary" type="button" data-trailer>Смотреть трейлер</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="movie-sessions" id="movie-sessions">
+      <div class="container">
+        <div class="section-heading section-heading--left">
+          <p class="section-heading__caption">Выберите кинотеатр и время</p>
+          <h2 class="section-heading__title">Сеансы фильма</h2>
+        </div>
+        <div class="date-picker">
+          <div class="date-picker__calendar"><button type="button" data-calendar-trigger
+              aria-label="Открыть календарь"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 2v3M17 2v3M3 9h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" />
+              </svg></button><input class="date-picker__input" type="date" aria-label="Выбрать дату"></div><button
+            class="date-picker__day is-active" type="button">Сегодня</button><button class="date-picker__day"
+            type="button">Завтра</button><button class="date-picker__custom" type="button" data-calendar-trigger>Выбрать
+            дату</button>
+        </div>
+        <article class="cinema-schedule">
+          <div class="cinema-schedule__about"><span>Кинотеатр</span>
+            <h2>Космик 7я</h2>
+            <p>ул. Вознесенская, 32а</p>
+          </div>
+          <div class="cinema-schedule__list cinema-schedule__list--times"><a class="session" href="#"><time>10:55</time>
+              <div>
+                <h3>Джон Уик 4</h3>
+                <p><span>18+</span><span>350 ₽</span></p>
+              </div>
+            </a><a class="session" href="#"><time>11:55</time>
+              <div>
+                <h3>Джон Уик 4</h3>
+                <p><span>18+</span><span>350 ₽</span></p>
+              </div>
+            </a></div>
+        </article>
+        <article class="cinema-schedule">
+          <div class="cinema-schedule__about"><span>Кинотеатр</span>
+            <h2>Космик Капитолий</h2>
+            <p>Ново­угличское шоссе, д.85</p>
+          </div>
+          <div class="cinema-schedule__list cinema-schedule__list--times"><a class="session" href="#"><time>13:55</time>
+              <div>
+                <h3>Джон Уик 4</h3>
+                <p><span>18+</span><span>350 ₽</span></p>
+              </div>
+            </a><a class="session" href="#"><time>16:40</time>
+              <div>
+                <h3>Джон Уик 4</h3>
+                <p><span>18+</span><span>450 ₽</span></p>
+              </div>
+            </a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner container"><button class="button footer__support" data-lost-ticket>Мне не пришёл
+        билет</button>
+      <div class="footer__brand"><a class="logo" href="index.html"><img class="logo__image" src="images/logo.svg"
+            alt="Космик кинотеатр"></a><a class="footer__social" href="#">VK ВКонтакте</a></div>
+      <div class="footer__menu"><strong>Меню</strong><a href="index.html#poster">Афиша</a><a
+          href="index.html#promotions">Акции</a><a href="index.html#contacts">Контакты</a><a
+          href="sessions.html">Сеансы</a><a href="index.html#coming">Скоро в кино</a></div>
+      <div class="footer__address"><strong>Сергиев Посад</strong><b>Космик Капитолий</b>
+        <p>Ново­угличское шоссе, д.85, ТРЦ «Капитолий»</p><b>Космик 7я</b>
+        <p>ул. Вознесенская, 32а, ТРЦ «Счастливая 7я»</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="ticket-modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog"><button class="modal__close" data-modal-close>×</button><span
+        class="modal__tag">Поддержка</span>
+      <h2>Мне не пришёл билет</h2>
+      <p>Оставьте данные покупки, и мы свяжемся с вами.</p>
+      <form class="form"><label>Номер телефона<input type="tel" required></label><label>Название фильма<input
+            type="text" value="Джон Уик 4" required></label><label>Дата сеанса<input type="date"
+            required></label><button class="button">Отправить</button>
+        <p class="form__success">Заявка отправлена.</p>
+      </form>
+    </div>
+  </div>
+  <div class="modal" id="trailer-modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog modal__dialog--video"><button class="modal__close" data-modal-close>×</button>
+      <div class="trailer-placeholder"><span>▶</span>
+        <p>Трейлер «Джон Уик 4»</p>
+      </div>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
